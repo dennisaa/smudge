@@ -1,0 +1,20 @@
+       TODO
+====================
+
+* See TODO files in subdirectories
+* Iteratively refine the fuzzer/taint propagation rules depending on
+  feedback from the end-to-end PoC, i.e. implement example taint tools
+  and see where improvement is needed
+* Implement IR optimizer
+    - Think about a proper design for this, and ways to minimize implementation effort
+* Faster taint tracking by optimizing DBI tools:
+    - Track taint at the BB or TRACE level rather than the instruction
+      level by generating per-BB/per-TRACE taint summaries, allowing
+      immediate propagation from tainted BB/TRACE inputs to associated
+      outputs. This may or may not be possible depending on where taint
+      sources/sinks are, among other things. Think about when/how this
+      could be made possible.
+* If backend encounters instruction it doesn't know how to instrument,
+  dump it into a *.db file so that we get a list of unknown instructions
+  that we can fuzz and add to the ruleset later
+

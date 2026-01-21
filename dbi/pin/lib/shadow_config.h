@@ -1,0 +1,9 @@
+#ifndef SMUDGE_SHADOW_CONFIG_H
+#define SMUDGE_SHADOW_CONFIG_H
+
+#include "pin.H"
+
+#define SHADOW_CPU_NREGS (LEVEL_BASE::REG::REG_LAST + 1)
+
+#endif /* SMUDGE_SHADOW_CONFIG_H */
+

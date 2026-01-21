@@ -1,0 +1,25 @@
+* On call, propagate taint to pushed return address if rsp is tainted? What about other stack instructions?
+
+* Improve handling of arithmetic instructions (perhaps a different fuzzing strategy to make sure all taint-relations are found)
+  OR: handle this in the optimizer (simplification/generalization rules).
+
+* How can we detect movzx semantics where the upper bytes are zeroed out and the lower ones copied?
+
+* For xchg, the taint rule should use a tmp variable, without it the semantics are like two consecutive moves in opposite directions.
+  This is partly implemented in taintrules.cc (in the generate_tmp_vars() function), but the implementation is incomplete and untested,
+  so it may be buggy!
+
+* Finish special case detection in taintrules.cc, add support for rip-relative lea with fixed offset: in these cases, 
+  rip has the same value on every test, and the offset is fixed, so the outcome is fixed and appears as a special value, 
+  when it's really not.
+
+* This is wrong, but it's just because we don't support SIMD yet:
+
+  movaps m16Wr16R(rip.r8W) {
+    clear(0)
+  }
+
+* Simplify complicated repe cmpsb conditions
+
+* Simplify conditions like if((!rcx.0) || (rcx.0))
+

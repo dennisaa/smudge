@@ -1,0 +1,772 @@
+:B:
+
+add r1RWr1R(eflags.r8W) {
+  $tmp0 = 0[0:1] | 1[0:1]
+  if T then 0[0:1] |= 1[0:1]
+  if T then 2.0 ~ $tmp0
+  if T then 2.2 ~ $tmp0
+  if T then 2.4 ~ $tmp0
+  if T then 2.6 ~ $tmp0
+  if T then 2.7 ~ $tmp0
+  if T then 2.11 ~ $tmp0
+}
+
+add r4RWi4(eflags.r8W) {
+  $tmp0 = 0[0:1]
+  $tmp1 = 0[0:1] | 0[1:2] | 0[2:3] | 0[3:4]
+  if T then 2.0 ~ $tmp1
+  if T then 2.2 ~ $tmp0
+  if T then 2.4 ~ $tmp0
+  if T then 2.6 ~ $tmp0
+  if T then 2.7 ~ $tmp1
+  if T then 2.11 ~ 0[3:4]
+}
+
+add r4RWr4R(eflags.r8W) {
+  $tmp0 = 0[0:1] | 1[0:1]
+  $tmp1 = 0[3:4] | 1[0:1] | 1[1:2] | 1[2:3] | 1[3:4]
+  if T then 0[0:1] |= 1[0:1]
+  if T then 0[1:2] |= 1[0:1] | 1[1:2]
+  if T then 0[2:3] |= 1[0:1] | 1[1:2] | 1[2:3]
+  if T then 0[3:4] |= 1[0:1] | 1[1:2] | 1[2:3] | 1[3:4]
+  if T then 2.0 ~ $tmp1
+  if T then 2.2 ~ $tmp0
+  if T then 2.4 ~ $tmp0
+  if T then 2.6 ~ 0[0:1] | 1[0:1] | 1[1:2] | 1[2:3] | 1[3:4]
+  if T then 2.7 ~ $tmp1
+  if T then 2.11 ~ 0[3:4] | 1[2:3] | 1[3:4]
+}
+
+add r8RWi8(eflags.r8W) {
+  $tmp0 = 0[0:1]
+  $tmp1 = 0[0:1] | 0[1:2] | 0[2:3] | 0[3:4] | 0[4:5] | 0[5:6] | 0[6:7] | 0[7:8]
+  if T then 2.0 ~ $tmp1
+  if T then 2.2 ~ $tmp0
+  if T then 2.4 ~ $tmp0
+  if T then 2.6 ~ $tmp1
+  if T then 2.7 ~ $tmp1
+  if T then 2.11 ~ 0[7:8]
+}
+
+add r8RWm8R(eflags.r8W) {
+  $tmp0 = 0[0:1] | 1[0:1]
+  if T then 0[0:1] |= 1[0:1]
+  if T then 0[1:2] |= 1[0:1] | 1[1:2]
+  if T then 0[2:3] |= 1[0:1] | 1[1:2] | 1[2:3]
+  if T then 0[3:4] |= 1[0:1] | 1[1:2] | 1[2:3] | 1[3:4]
+  if T then 0[4:5] |= 1[0:1] | 1[1:2] | 1[2:3] | 1[3:4] | 1[4:5]
+  if T then 0[5:6] |= 1[0:1] | 1[1:2] | 1[2:3] | 1[3:4] | 1[4:5] | 1[5:6]
+  if T then 0[6:7] |= 1[0:1] | 1[1:2] | 1[2:3] | 1[3:4] | 1[4:5] | 1[5:6] | 1[6:7]
+  if T then 0[7:8] |= 1[0:1] | 1[1:2] | 1[2:3] | 1[3:4] | 1[4:5] | 1[5:6] | 1[6:7] | 1[7:8]
+  if T then 2.0 ~ 0[7:8] | 1[0:1] | 1[1:2] | 1[2:3] | 1[3:4] | 1[4:5] | 1[5:6] | 1[6:7] | 1[7:8]
+  if T then 2.2 ~ $tmp0
+  if T then 2.4 ~ $tmp0
+  if T then 2.6 ~ 0[0:1] | 1[0:1] | 1[1:2] | 1[2:3] | 1[3:4] | 1[4:5] | 1[5:6] | 1[6:7] | 1[7:8]
+  if T then 2.7 ~ 0[6:7] | 0[7:8] | 1[0:1] | 1[1:2] | 1[2:3] | 1[3:4] | 1[4:5] | 1[5:6] | 1[6:7] | 1[7:8]
+  if T then 2.11 ~ 0[6:7] | 0[7:8] | 1[7:8]
+}
+
+add r8RWr8R(eflags.r8W) {
+  $tmp0 = 0[0:1] | 0[1:2] | 0[2:3] | 0[3:4] | 0[4:5] | 0[5:6] | 0[6:7] | 0[7:8] | 1[0:1] | 1[1:2] | 1[2:3] | 1[3:4] | 1[4:5] | 1[5:6] | 1[6:7] | 1[7:8]
+  $tmp1 = 0[0:1] | 1[0:1]
+  if T then 0[0:1] |= 1[0:1]
+  if T then 0[1:2] |= 1[0:1] | 1[1:2]
+  if T then 0[2:3] |= 1[0:1] | 1[1:2] | 1[2:3]
+  if T then 0[3:4] |= 1[0:1] | 1[1:2] | 1[2:3] | 1[3:4]
+  if T then 0[4:5] |= 1[0:1] | 1[1:2] | 1[2:3] | 1[3:4] | 1[4:5]
+  if T then 0[5:6] |= 1[0:1] | 1[1:2] | 1[2:3] | 1[3:4] | 1[4:5] | 1[5:6]
+  if T then 0[6:7] |= 1[0:1] | 1[1:2] | 1[2:3] | 1[3:4] | 1[4:5] | 1[5:6] | 1[6:7]
+  if T then 0[7:8] |= 1[0:1] | 1[1:2] | 1[2:3] | 1[3:4] | 1[4:5] | 1[5:6] | 1[6:7] | 1[7:8]
+  if T then 2.0 ~ $tmp0
+  if T then 2.2 ~ $tmp1
+  if T then 2.4 ~ $tmp1
+  if T then 2.6 ~ 0[0:1] | 1[0:1] | 1[1:2] | 1[2:3] | 1[3:4] | 1[4:5] | 1[5:6] | 1[6:7] | 1[7:8]
+  if T then 2.7 ~ $tmp0
+  if T then 2.11 ~ 0[6:7] | 0[7:8] | 1[6:7] | 1[7:8]
+}
+
+and m4RWi4(eflags.r8W) {
+  if T then 2.2 ~ 0[0:1]
+  if T then 2.6 ~ 0[0:1] | 0[1:2] | 0[2:3] | 0[3:4]
+  if T then 2.7 ~ 0[3:4]
+}
+
+and r1RWm1R(eflags.r8W) {
+  $tmp0 = 0[0:1] | 1[0:1]
+  if T then 0[0:1] |= 1[0:1]
+  if T then 2.2 ~ $tmp0
+  if T then 2.6 ~ $tmp0
+  if T then 2.7 ~ $tmp0
+}
+
+and r1RWr1R(eflags.r8W) {
+  $tmp0 = 0[0:1] | 1[0:1]
+  if T then 0[0:1] |= 1[0:1]
+  if T then 2.2 ~ $tmp0
+  if T then 2.6 ~ $tmp0
+  if T then 2.7 ~ $tmp0
+}
+
+and r4RWi4(eflags.r8W) {
+  if T then 2.2 ~ 0[0:1]
+  if T then 2.6 ~ 0[0:1] | 0[1:2] | 0[2:3] | 0[3:4]
+  if T then 2.7 ~ 0[3:4]
+}
+
+and r4RWr4R(eflags.r8W) {
+  if T then 0[0:4] |= 1[0:4]
+  if T then 2.2 ~ 0[0:1] | 1[0:1]
+  if T then 2.6 ~ 0[0:1] | 0[1:2] | 0[2:3] | 0[3:4] | 1[0:1] | 1[1:2] | 1[2:3] | 1[3:4]
+  if T then 2.7 ~ 0[3:4] | 1[3:4]
+}
+
+bt r4Rr4R(eflags.r8W) {
+  if T then 2.0 ~ 0[0:1] | 0[1:2] | 0[2:3] | 0[3:4] | 1[0:1]
+}
+
+bt r8Rr8R(eflags.r8W) {
+  if T then 2.0 ~ 0[0:1] | 0[1:2] | 0[2:3] | 0[3:4] | 0[4:5] | 0[5:6] | 0[6:7] | 0[7:8] | 1[0:1]
+}
+
+call m8R(rip.r8W,rsp.r8RW,[stack-8].s8W) {
+  if T then 1[0:4] = 0[0:4]
+}
+
+call r8R(rip.r8W,rsp.r8RW,[stack-8].s8W) {
+  if T then 1[0:4] = 0[0:4]
+}
+
+cmove r4Wr4R(eflags.r8Rp) {
+  if (eflags.6) then 0[0:4] = 1[0:4]
+}
+
+cmove r8Wr8R(eflags.r8Rp) {
+  if (eflags.6) then 0[0:8] = 1[0:8]
+}
+
+cmovne r4Wr4R(eflags.r8Rp) {
+  if (!eflags.6) then 0[0:4] = 1[0:4]
+}
+
+cmovne r8Wr8R(eflags.r8Rp) {
+  if (!eflags.6) then 0[0:8] = 1[0:8]
+}
+
+cmp m1Ri1(eflags.r8W) {
+  $tmp0 = 0[0:1]
+  if T then 2.0 ~ $tmp0
+  if T then 2.2 ~ $tmp0
+  if T then 2.4 ~ $tmp0
+  if T then 2.6 ~ $tmp0
+  if T then 2.7 ~ $tmp0
+  if T then 2.11 ~ $tmp0
+}
+
+cmp m1Rr1R(eflags.r8W) {
+  $tmp0 = 0[0:1] | 1[0:1]
+  if T then 2.0 ~ $tmp0
+  if T then 2.2 ~ $tmp0
+  if T then 2.4 ~ $tmp0
+  if T then 2.6 ~ $tmp0
+  if T then 2.7 ~ $tmp0
+  if T then 2.11 ~ $tmp0
+}
+
+cmp m4Ri4(eflags.r8W) {
+  $tmp0 = 0[0:1]
+  $tmp1 = 0[0:1] | 0[1:2] | 0[2:3] | 0[3:4]
+  if T then 2.0 ~ $tmp1
+  if T then 2.2 ~ $tmp0
+  if T then 2.4 ~ $tmp0
+  if T then 2.7 ~ $tmp1
+  if T then 2.11 ~ 0[3:4]
+}
+
+cmp m8Ri8(eflags.r8W) {
+  $tmp0 = 0[0:1]
+  $tmp1 = 0[0:1] | 0[1:2] | 0[6:7] | 0[7:8]
+  if T then 2.0 ~ $tmp1
+  if T then 2.2 ~ $tmp0
+  if T then 2.4 ~ $tmp0
+  if T then 2.6 ~ $tmp1
+  if T then 2.7 ~ $tmp1
+  if T then 2.11 ~ 0[7:8]
+}
+
+cmp m8Rr8R(eflags.r8W) {
+  $tmp0 = 0[0:1] | 0[1:2] | 0[2:3] | 0[3:4] | 0[4:5] | 0[5:6] | 0[6:7] | 0[7:8] | 1[7:8]
+  $tmp1 = 0[0:1] | 1[0:1]
+  if T then 2.0 ~ $tmp0
+  if T then 2.2 ~ $tmp1
+  if T then 2.4 ~ $tmp1
+  if T then 2.6 ~ 0[0:1] | 1[7:8]
+  if T then 2.7 ~ $tmp0
+  if T then 2.11 ~ 0[6:7] | 0[7:8] | 1[7:8]
+}
+
+cmp r1Ri1(eflags.r8W) {
+  $tmp0 = 0[0:1]
+  if T then 2.0 ~ $tmp0
+  if T then 2.2 ~ $tmp0
+  if T then 2.4 ~ $tmp0
+  if T then 2.6 ~ $tmp0
+  if T then 2.7 ~ $tmp0
+  if T then 2.11 ~ $tmp0
+}
+
+cmp r1Rr1R(eflags.r8W) {
+  $tmp0 = 0[0:1] | 1[0:1]
+  if T then 2.0 ~ $tmp0
+  if T then 2.2 ~ $tmp0
+  if T then 2.4 ~ $tmp0
+  if T then 2.6 ~ $tmp0
+  if T then 2.7 ~ $tmp0
+  if T then 2.11 ~ $tmp0
+}
+
+cmp r4Ri4(eflags.r8W) {
+  $tmp0 = 0[0:1]
+  $tmp1 = 0[0:1] | 0[1:2] | 0[2:3] | 0[3:4]
+  if T then 2.0 ~ $tmp1
+  if T then 2.2 ~ $tmp0
+  if T then 2.4 ~ $tmp0
+  if T then 2.6 ~ $tmp1
+  if T then 2.7 ~ $tmp1
+  if T then 2.11 ~ 0[3:4]
+}
+
+cmp r4Rm4R(eflags.r8W) {
+  $tmp0 = 0[0:1] | 1[0:1]
+  if T then 2.0 ~ 0[0:1] | 0[1:2] | 0[2:3] | 0[3:4] | 1[3:4]
+  if T then 2.2 ~ $tmp0
+  if T then 2.4 ~ $tmp0
+  if T then 2.6 ~ 0[0:1] | 1[3:4]
+  if T then 2.7 ~ 0[0:1] | 0[1:2] | 0[2:3] | 0[3:4] | 1[2:3] | 1[3:4]
+  if T then 2.11 ~ 0[3:4] | 1[2:3] | 1[3:4]
+}
+
+cmp r8Ri8(eflags.r8W) {
+  $tmp0 = 0[0:1]
+  $tmp1 = 0[0:1] | 0[1:2] | 0[2:3] | 0[3:4] | 0[4:5] | 0[5:6] | 0[6:7] | 0[7:8]
+  if T then 2.0 ~ $tmp1
+  if T then 2.2 ~ $tmp0
+  if T then 2.4 ~ $tmp0
+  if T then 2.6 ~ $tmp1
+  if T then 2.7 ~ $tmp1
+  if T then 2.11 ~ 0[7:8]
+}
+
+cmp r8Rm8R(eflags.r8W) {
+  $tmp0 = 0[0:1] | 0[1:2] | 0[2:3] | 0[3:4] | 0[4:5] | 0[5:6] | 0[6:7] | 0[7:8] | 1[7:8]
+  $tmp1 = 0[0:1] | 1[0:1]
+  if T then 2.0 ~ $tmp0
+  if T then 2.2 ~ $tmp1
+  if T then 2.4 ~ $tmp1
+  if T then 2.6 ~ 0[0:1] | 1[7:8]
+  if T then 2.7 ~ $tmp0
+  if T then 2.11 ~ 0[7:8] | 1[7:8]
+}
+
+cmp r8Rr8R(eflags.r8W) {
+  $tmp0 = 0[0:1] | 0[1:2] | 0[2:3] | 0[3:4] | 0[4:5] | 0[5:6] | 0[6:7] | 0[7:8] | 1[1:2] | 1[2:3] | 1[3:4] | 1[4:5] | 1[5:6] | 1[6:7] | 1[7:8]
+  $tmp1 = 0[0:1] | 1[0:1]
+  if T then 2.0 ~ $tmp0
+  if T then 2.2 ~ $tmp1
+  if T then 2.4 ~ $tmp1
+  if T then 2.6 ~ 0[0:1] | 1[7:8]
+  if T then 2.7 ~ $tmp0
+  if T then 2.11 ~ 0[6:7] | 0[7:8] | 1[6:7] | 1[7:8]
+}
+
+div r8R(eflags.r8W,rax.r8RW,rdx.r8RW) {
+  $tmp0 = 0[0:1] | 0[1:2] | 0[2:3] | 0[3:4] | 0[4:5] | 0[5:6] | 0[6:7] | 0[7:8] | 3[0:1] | 3[1:2] | 3[2:3] | 3[3:4] | 3[4:5] | 3[5:6] | 3[6:7] | 3[7:8]
+  if T then 1.16 ~ 0[0:1] | 0[1:2] | 0[2:3] | 0[3:4] | 0[4:5] | 0[5:6] | 0[6:7] | 0[7:8] | 3[7:8]
+  if T then 2[0:1] |= $tmp0
+  if T then 2[1:2] |= $tmp0
+  if T then 2[2:3] |= $tmp0
+  if T then 2[3:4] |= 0[0:1] | 0[1:2] | 0[2:3] | 0[3:4] | 0[4:5] | 0[5:6] | 0[6:7] | 0[7:8] | 3[1:2] | 3[2:3] | 3[3:4] | 3[4:5] | 3[5:6] | 3[6:7] | 3[7:8]
+  if T then 2[4:5] |= 0[0:1] | 0[1:2] | 0[2:3] | 0[3:4] | 0[4:5] | 0[5:6] | 0[6:7] | 0[7:8] | 3[2:3] | 3[3:4] | 3[4:5] | 3[5:6] | 3[6:7] | 3[7:8]
+  if T then 2[5:6] |= 0[0:1] | 0[1:2] | 0[2:3] | 0[3:4] | 0[4:5] | 0[5:6] | 0[6:7] | 0[7:8] | 3[3:4] | 3[4:5] | 3[5:6] | 3[6:7] | 3[7:8]
+  if T then 2[6:7] |= 0[0:1] | 0[1:2] | 0[2:3] | 0[3:4] | 0[4:5] | 0[5:6] | 0[6:7] | 0[7:8] | 3[4:5] | 3[5:6] | 3[6:7] | 3[7:8]
+  if T then 2[7:8] |= 0[0:1] | 0[1:2] | 0[2:3] | 0[3:4] | 0[4:5] | 0[5:6] | 0[6:7] | 0[7:8] | 3[4:5] | 3[6:7] | 3[7:8]
+  if T then 3[0:1] |= 0[0:1] | 0[1:2] | 0[2:3] | 0[3:4] | 0[4:5] | 0[5:6] | 0[6:7] | 0[7:8] | 2[0:1] | 2[7:8]
+  if T then 3[1:2] |= 0[0:1] | 0[1:2] | 0[2:3] | 0[3:4] | 0[4:5] | 0[5:6] | 0[6:7] | 0[7:8] | 2[0:1] | 2[1:2] | 2[7:8]
+  if T then 3[2:3] |= 0[0:1] | 0[1:2] | 0[2:3] | 0[3:4] | 0[4:5] | 0[5:6] | 0[6:7] | 0[7:8] | 2[1:2] | 2[2:3] | 2[7:8]
+  if T then 3[3:4] |= 0[0:1] | 0[1:2] | 0[2:3] | 0[3:4] | 0[4:5] | 0[5:6] | 0[6:7] | 0[7:8] | 2[2:3] | 2[3:4] | 2[7:8]
+  if T then 3[4:5] |= 0[0:1] | 0[1:2] | 0[2:3] | 0[3:4] | 0[4:5] | 0[5:6] | 0[6:7] | 0[7:8] | 2[3:4] | 2[4:5] | 2[7:8]
+  if T then 3[5:6] |= 0[0:1] | 0[1:2] | 0[2:3] | 0[3:4] | 0[4:5] | 0[5:6] | 0[6:7] | 0[7:8] | 2[3:4] | 2[4:5] | 2[5:6] | 2[7:8]
+  if T then 3[6:7] |= 0[0:1] | 0[1:2] | 0[2:3] | 0[3:4] | 0[4:5] | 0[5:6] | 0[6:7] | 0[7:8] | 2[5:6] | 2[6:7] | 2[7:8]
+  if T then 3[7:8] |= 0[0:1] | 0[1:2] | 0[2:3] | 0[3:4] | 0[4:5] | 0[5:6] | 0[6:7] | 0[7:8] | 2[6:7] | 2[7:8]
+}
+
+imul r8RWr8R(eflags.r8W) {
+  $tmp0 = 0[3:4] | 0[4:5] | 0[5:6] | 0[6:7] | 0[7:8] | 1[3:4] | 1[4:5] | 1[5:6] | 1[6:7] | 1[7:8]
+  if T then 0[0:1] |= 1[0:1]
+  if T then 0[1:2] |= 1[0:1] | 1[1:2]
+  if T then 0[2:3] |= 1[0:1] | 1[1:2] | 1[2:3]
+  if T then 0[3:4] |= 1[0:1] | 1[1:2] | 1[2:3] | 1[3:4]
+  if T then 0[4:5] |= 1[0:1] | 1[1:2] | 1[2:3] | 1[3:4] | 1[4:5]
+  if T then 0[5:6] |= 1[0:1] | 1[1:2] | 1[2:3] | 1[3:4] | 1[4:5] | 1[5:6]
+  if T then 0[6:7] |= 1[0:1] | 1[1:2] | 1[2:3] | 1[3:4] | 1[4:5] | 1[5:6] | 1[6:7]
+  if T then 0[7:8] |= 1[0:1] | 1[1:2] | 1[2:3] | 1[3:4] | 1[4:5] | 1[5:6] | 1[6:7] | 1[7:8]
+  if T then 2.0 ~ $tmp0
+  if T then 2.2 ~ 0[0:1] | 1[0:1]
+  if T then 2.7 ~ 0[0:1] | 0[1:2] | 0[2:3] | 0[3:4] | 0[4:5] | 0[5:6] | 0[6:7] | 0[7:8] | 1[0:1] | 1[1:2] | 1[2:3] | 1[3:4] | 1[4:5] | 1[5:6] | 1[6:7] | 1[7:8]
+  if T then 2.11 ~ $tmp0
+}
+
+jmp m8R(rip.r8W) {
+  if T then 1[0:4] = 0[0:4]
+}
+
+jmp r8R(rip.r8W) {
+  if T then 1[0:4] = 0[0:4]
+}
+
+lea r4Wm4R {
+  if T then 0[0:4] = @1
+}
+
+lea r8Wm8R {
+  if T then 0[0:8] = @1
+}
+
+mov m1Wi1 {
+  if T then clear(0)
+}
+
+mov m1Wr1R {
+  if T then 0[0:1] = 1[0:1]
+}
+
+mov m2Wr2R {
+  if T then 0[0:2] = 1[0:2]
+}
+
+mov m4Wi4 {
+  if T then clear(0)
+}
+
+mov m4Wr4R {
+  if T then 0[0:4] = 1[0:4]
+}
+
+mov m8Wi8 {
+  if T then clear(0)
+}
+
+mov m8Wr8R {
+  if T then 0[0:8] = 1[0:8]
+}
+
+mov r4Wi4 {
+  if T then clear(0)
+}
+
+mov r4Wm4R {
+  if T then 0[0:4] = 1[0:4]
+}
+
+mov r4Wr4R {
+  if T then 0[0:4] = 1[0:4]
+}
+
+mov r8Wi8 {
+  if T then clear(0)
+}
+
+mov r8Wm8R {
+  if T then 0[0:8] = 1[0:8]
+}
+
+mov r8Wr8R {
+  if T then 0[0:8] = 1[0:8]
+}
+
+movabs r8Wi8 {
+  if T then clear(0)
+}
+
+movaps m16Wr16R {
+  if T then clear(0)
+}
+
+movsx r4Wr1R {
+  $tmp0 = 1[0:1]
+  if T then 0[0:1] = $tmp0
+  if T then 0[1:2] = $tmp0
+  if T then 0[2:3] = $tmp0
+  if T then 0[3:4] = $tmp0
+}
+
+movsxd r8Wr4R {
+  $tmp0 = 1[3:4]
+  if T then 0[0:4] = 1[0:4]
+  if T then 0[4:5] = $tmp0
+  if T then 0[5:6] = $tmp0
+  if T then 0[6:7] = $tmp0
+  if T then 0[7:8] = $tmp0
+}
+
+movzx r4Wm1R {
+  if T then 0[0:1] = 1[0:1]
+}
+
+movzx r4Wm2R {
+  if T then 0[0:2] = 1[0:2]
+}
+
+movzx r4Wr1R {
+  if T then 0[0:1] = 1[0:1]
+}
+
+mul r8R(eflags.r8W,rax.r8RW,rdx.r8W) {
+  $tmp0 = 0[0:1] | 0[1:2] | 0[2:3] | 0[3:4] | 0[4:5] | 0[5:6] | 0[6:7] | 0[7:8] | 2[0:1] | 2[1:2] | 2[2:3] | 2[3:4] | 2[4:5] | 2[5:6] | 2[6:7] | 2[7:8]
+  $tmp1 = 0[1:2] | 0[2:3] | 0[3:4] | 0[4:5] | 0[5:6] | 0[6:7] | 0[7:8] | 2[0:1] | 2[1:2] | 2[2:3] | 2[3:4] | 2[4:5] | 2[5:6] | 2[6:7] | 2[7:8]
+  $tmp2 = 0[4:5] | 0[5:6] | 0[6:7] | 0[7:8] | 2[0:1] | 2[1:2] | 2[6:7] | 2[7:8]
+  if T then 1.0 ~ $tmp2
+  if T then 1.2 ~ 0[0:1] | 2[0:1]
+  if T then 1.7 ~ $tmp0
+  if T then 1.11 ~ $tmp2
+  if T then 2[0:1] |= 0[0:1]
+  if T then 2[1:2] |= 0[0:1] | 0[1:2]
+  if T then 2[2:3] |= 0[0:1] | 0[1:2] | 0[2:3]
+  if T then 2[3:4] |= 0[0:1] | 0[1:2] | 0[2:3] | 0[3:4]
+  if T then 2[4:5] |= 0[0:1] | 0[1:2] | 0[2:3] | 0[3:4] | 0[4:5]
+  if T then 2[5:6] |= 0[0:1] | 0[1:2] | 0[2:3] | 0[3:4] | 0[4:5] | 0[5:6]
+  if T then 2[6:7] |= 0[0:1] | 0[1:2] | 0[2:3] | 0[3:4] | 0[4:5] | 0[5:6] | 0[6:7]
+  if T then 2[7:8] |= 0[0:1] | 0[1:2] | 0[2:3] | 0[3:4] | 0[4:5] | 0[5:6] | 0[6:7] | 0[7:8]
+  if T then 3[0:1] = $tmp0
+  if T then 3[1:2] = $tmp0
+  if T then 3[2:3] = $tmp0
+  if T then 3[3:4] = $tmp1
+  if T then 3[4:5] = $tmp1
+  if T then 3[5:6] = 0[3:4] | 0[4:5] | 0[5:6] | 0[6:7] | 0[7:8] | 2[1:2] | 2[3:4] | 2[4:5] | 2[5:6] | 2[6:7] | 2[7:8]
+  if T then 3[6:7] = 0[5:6] | 0[6:7] | 0[7:8] | 2[1:2] | 2[5:6] | 2[6:7] | 2[7:8]
+  if T then 3[7:8] = 0[6:7] | 0[7:8] | 2[6:7] | 2[7:8]
+}
+
+neg r4RW(eflags.r8W) {
+  $tmp0 = 0[0:1]
+  $tmp1 = 0[0:1] | 0[1:2] | 0[2:3] | 0[3:4]
+  if T then 1.0 ~ $tmp1
+  if T then 1.2 ~ $tmp0
+  if T then 1.4 ~ $tmp0
+  if T then 1.6 ~ $tmp1
+  if T then 1.7 ~ $tmp1
+  if T then 1.11 ~ 0[3:4]
+}
+
+or r4RWi4(eflags.r8W) {
+  if T then 2.2 ~ 0[0:1]
+  if T then 2.7 ~ 0[3:4]
+}
+
+or r4RWm4R(eflags.r8W) {
+  if T then 0[0:4] |= 1[0:4]
+  if T then 2.2 ~ 0[0:1] | 1[0:1]
+  if T then 2.6 ~ 0[0:1] | 0[3:4] | 1[0:1] | 1[2:3] | 1[3:4]
+  if T then 2.7 ~ 0[3:4] | 1[3:4]
+}
+
+pop r8W(rsp.r8RW,[stack+0].s8R) {
+  if T then 0[0:8] = 2[0:8]
+  if T then 0[0:8] |~ 1[0:8]
+}
+
+push m8R(rsp.r8RW,[stack-8].s8W) {
+  if T then 2[0:8] = 0[0:8]
+}
+
+push r8R(rsp.r8RW,[stack-8].s8W) {
+  if T then 2[0:8] = 0[0:8]
+}
+
+rep stosq m8Wr8R(eflags.r8Rp,rax.r8R,rcx.r8RWp,rdi.r8RW) {
+  if !(rcx==0 && eflags==514) then 0[0:1] = 1[0:1] | 3[0:1]
+  if !(rcx==0 && eflags==514) then 0[1:2] = 1[1:2] | 3[1:2]
+  if !(rcx==0 && eflags==514) then 0[2:3] = 1[2:3] | 3[2:3]
+  if !(rcx==0 && eflags==514) then 0[3:4] = 1[3:4] | 3[3:4]
+  if !(rcx==0 && eflags==514) then 0[4:5] = 1[4:5] | 3[4:5]
+  if !(rcx==0 && eflags==514) then 0[5:6] = 1[5:6] | 3[5:6]
+  if !(rcx==0 && eflags==514) then 0[6:7] = 1[6:7] | 3[6:7]
+  if !(rcx==0 && eflags==514) then 0[7:8] = 1[7:8] | 3[7:8]
+}
+
+repe cmpsb m1Rm1R(eflags.r8RWp,rcx.r8RWp,rdi.r8RW,rsi.r8RW) {
+  $tmp0 = 0[0:1] | 1[0:1]
+  if (!rcx.0 && !rcx.1 && !rcx.7) || (!rcx.0 && !rcx.1 && rcx.7 && rcx.8 && !rcx.55 && rcx.56 && rcx.63) || (!rcx.0 && !rcx.1 && rcx.7 && rcx.8 && rcx.55 && !rcx.56 && rcx.63) || (!rcx.0 && rcx.1 && !rcx.7) || (!rcx.0 && rcx.1 && rcx.7 && rcx.8) || (!rcx.0 && rcx.1) || (!rcx.0) || (rcx.0 && !rcx.1 && !rcx.7 && !rcx.8) || (rcx.0 && !rcx.1 && !rcx.7 && rcx.8 && rcx.55 && !rcx.56 && rcx.63) || (rcx.0 && !rcx.1 && rcx.7 && rcx.8 && rcx.55 && rcx.56 && rcx.63) || (rcx.0 && !rcx.1) || (rcx.0 && rcx.1 && !rcx.7) || (rcx.0 && rcx.1 && rcx.7 && !rcx.8) || (rcx.0 && rcx.1) || (rcx.0) then 2.0 |~ $tmp0
+  if (!rcx.0 && !rcx.1 && !rcx.7) || (!rcx.0 && !rcx.1 && rcx.7 && rcx.8 && !rcx.55 && rcx.56 && rcx.63) || (!rcx.0 && !rcx.1 && rcx.7 && rcx.8 && rcx.55 && !rcx.56 && rcx.63) || (!rcx.0 && rcx.1 && !rcx.7) || (!rcx.0 && rcx.1 && rcx.7 && rcx.8) || (!rcx.0 && rcx.1) || (!rcx.0) || (rcx.0 && !rcx.1 && !rcx.7 && !rcx.8) || (rcx.0 && !rcx.1 && !rcx.7 && rcx.8 && rcx.55 && !rcx.56 && rcx.63) || (rcx.0 && !rcx.1 && rcx.7 && rcx.8 && rcx.55 && rcx.56 && rcx.63) || (rcx.0 && !rcx.1) || (rcx.0 && rcx.1 && !rcx.7) || (rcx.0 && rcx.1 && rcx.7 && !rcx.8) || (rcx.0 && rcx.1) || (rcx.0) then 2.2 |~ $tmp0
+  if (!rcx.0 && !rcx.1 && !rcx.7) || (!rcx.0 && !rcx.1 && rcx.7 && rcx.8 && !rcx.55 && rcx.56 && rcx.63) || (!rcx.0 && !rcx.1 && rcx.7 && rcx.8 && rcx.55 && !rcx.56 && rcx.63) || (!rcx.0 && rcx.1 && !rcx.7) || (!rcx.0 && rcx.1 && rcx.7 && rcx.8) || (!rcx.0 && rcx.1) || (!rcx.0) || (rcx.0 && !rcx.1 && !rcx.7 && !rcx.8) || (rcx.0 && !rcx.1 && !rcx.7 && rcx.8 && rcx.55 && !rcx.56 && rcx.63) || (rcx.0 && !rcx.1 && rcx.7 && rcx.8 && rcx.55 && rcx.56 && rcx.63) || (rcx.0 && !rcx.1) || (rcx.0 && rcx.1 && !rcx.7) || (rcx.0 && rcx.1 && rcx.7 && !rcx.8) || (rcx.0 && rcx.1) || (rcx.0) then 2.4 |~ $tmp0
+  if (!rcx.0 && !rcx.1 && !rcx.7) || (!rcx.0 && !rcx.1 && rcx.7 && rcx.8 && !rcx.55 && rcx.56 && rcx.63) || (!rcx.0 && !rcx.1 && rcx.7 && rcx.8 && rcx.55 && !rcx.56 && rcx.63) || (!rcx.0 && rcx.1 && !rcx.7) || (!rcx.0 && rcx.1 && rcx.7 && rcx.8) || (!rcx.0 && rcx.1) || (!rcx.0) || (rcx.0 && !rcx.1 && !rcx.7 && !rcx.8) || (rcx.0 && !rcx.1 && !rcx.7 && rcx.8 && rcx.55 && !rcx.56 && rcx.63) || (rcx.0 && !rcx.1 && rcx.7 && rcx.8 && rcx.55 && rcx.56 && rcx.63) || (rcx.0 && !rcx.1) || (rcx.0 && rcx.1 && !rcx.7) || (rcx.0 && rcx.1 && rcx.7 && !rcx.8) || (rcx.0 && rcx.1) || (rcx.0) then 2.6 |~ $tmp0
+  if (!rcx.0 && !rcx.1 && !rcx.7) || (!rcx.0 && !rcx.1 && rcx.7 && rcx.8 && !rcx.55 && rcx.56 && rcx.63) || (!rcx.0 && !rcx.1 && rcx.7 && rcx.8 && rcx.55 && !rcx.56 && rcx.63) || (!rcx.0 && rcx.1 && !rcx.7) || (!rcx.0 && rcx.1 && rcx.7 && rcx.8) || (!rcx.0 && rcx.1) || (!rcx.0) || (rcx.0 && !rcx.1 && !rcx.7 && !rcx.8) || (rcx.0 && !rcx.1 && !rcx.7 && rcx.8 && rcx.55 && !rcx.56 && rcx.63) || (rcx.0 && !rcx.1 && rcx.7 && rcx.8 && rcx.55 && rcx.56 && rcx.63) || (rcx.0 && !rcx.1) || (rcx.0 && rcx.1 && !rcx.7) || (rcx.0 && rcx.1 && rcx.7 && !rcx.8) || (rcx.0 && rcx.1) || (rcx.0) then 2.7 |~ $tmp0
+  if (!rcx.0 && !rcx.1 && !rcx.7) || (!rcx.0 && !rcx.1 && rcx.7 && rcx.8 && !rcx.55 && rcx.56 && rcx.63) || (!rcx.0 && !rcx.1 && rcx.7 && rcx.8 && rcx.55 && !rcx.56 && rcx.63) || (!rcx.0 && rcx.1 && !rcx.7) || (!rcx.0 && rcx.1 && rcx.7 && rcx.8) || (!rcx.0 && rcx.1) || (!rcx.0) || (rcx.0 && !rcx.1 && !rcx.7 && !rcx.8) || (rcx.0 && !rcx.1 && !rcx.7 && rcx.8 && rcx.55 && !rcx.56 && rcx.63) || (rcx.0 && !rcx.1 && rcx.7 && rcx.8 && rcx.55 && rcx.56 && rcx.63) || (rcx.0 && !rcx.1) || (rcx.0 && rcx.1 && !rcx.7) || (rcx.0 && rcx.1 && rcx.7 && !rcx.8) || (rcx.0 && rcx.1) || (rcx.0) then 2.11 |~ $tmp0
+  if (!rcx.0 && !rcx.1 && !rcx.7) || (!rcx.0 && !rcx.1 && rcx.7 && rcx.8 && !rcx.55 && rcx.56 && rcx.63) || (!rcx.0 && !rcx.1 && rcx.7 && rcx.8 && rcx.55 && !rcx.56 && rcx.63) || (!rcx.0 && rcx.1 && !rcx.7) || (!rcx.0 && rcx.1 && rcx.7 && rcx.8) || (!rcx.0 && rcx.1) || (!rcx.0) || (rcx.0 && !rcx.1 && !rcx.7 && !rcx.8) || (rcx.0 && !rcx.1 && !rcx.7 && rcx.8 && rcx.55 && !rcx.56 && rcx.63) || (rcx.0 && !rcx.1 && rcx.7 && rcx.8 && rcx.55 && rcx.56 && rcx.63) || (rcx.0 && !rcx.1) || (rcx.0 && rcx.1 && !rcx.7) || (rcx.0 && rcx.1 && rcx.7 && !rcx.8) || (rcx.0 && rcx.1) || (rcx.0) then 2.16 |~ $tmp0
+}
+
+ret (rip.r8W,rsp.r8RW,[stack+0].s8R) {
+  if T then 0[0:4] = 2[0:4]
+  if T then 0[0:4] |~ 1[0:8]
+}
+
+sar r8RWi1(eflags.r8W) {
+  if T then 2.0 ~ 0[0:1]
+  if T then 2.2 ~ 0[0:1] | 0[1:2]
+  if T then 2.6 ~ 0[0:1] | 0[1:2] | 0[6:7] | 0[7:8]
+  if T then 2.7 ~ 0[7:8]
+}
+
+sar r8RWi8(eflags.r8W) {
+  if T then 2.0 ~ 0[0:1]
+  if T then 2.2 ~ 0[0:1] | 0[1:2]
+  if T then 2.6 ~ 0[0:1] | 0[1:2] | 0[6:7] | 0[7:8]
+  if T then 2.7 ~ 0[7:8]
+}
+
+sbb r8RWi8(eflags.r8RWp) {
+  $tmp0 = 0[0:1]
+  $tmp1 = 0[0:1] | 0[1:2] | 0[6:7] | 0[7:8]
+  if T then 2.0 |~ $tmp1
+  if T then 2.2 |~ $tmp0
+  if T then 2.4 |~ $tmp0
+  if T then 2.6 |~ $tmp0
+  if T then 2.7 |~ $tmp1
+  if T then 2.11 |~ 0[7:8]
+}
+
+seta r1W(eflags.r8Rp) {
+  if T then 0[0:1] ~ 1.0 | 1.6
+}
+
+setb r1W(eflags.r8Rp) {
+  if T then 0[0:1] ~ 1.0
+}
+
+sete r1W(eflags.r8Rp) {
+  if T then 0[0:1] ~ 1.6
+}
+
+setne m1W(eflags.r8Rp) {
+  if T then 0[0:1] ~ 1.6
+}
+
+setne r1W(eflags.r8Rp) {
+  if T then 0[0:1] ~ 1.6
+}
+
+shl r4RWi1(eflags.r8W) {
+  $tmp0 = 0[3:4]
+  if T then 2.0 ~ $tmp0
+  if T then 2.2 ~ 0[0:1]
+  if T then 2.6 ~ 0[0:1] | 0[1:2] | 0[2:3] | 0[3:4]
+  if T then 2.7 ~ $tmp0
+  if T then 2.11 ~ $tmp0
+}
+
+shl r4RWr1R(rcx.r8Rp,eflags.r8W) {
+  $tmp0 = 0[0:1] | 0[1:2] | 0[2:3] | 0[3:4] | 1[0:1]
+  $tmp1 = 0[0:1] | 1[0:1]
+  $tmp2 = 1[0:1]
+  if (rcx.0) then 0[0:1] |= $tmp2
+  if (rcx.0) then 0[1:2] |= $tmp2
+  if (rcx.0) then 0[2:3] |= $tmp2
+  if (rcx.0) then 0[3:4] |= $tmp2
+  if (rcx.0) then 3.0 ~ $tmp0
+  if (rcx.0) then 3.2 ~ $tmp1
+  if (rcx.0) then 3.4 ~ $tmp2
+  if (rcx.0) then 3.6 ~ $tmp1
+  if (rcx.0) then 3.7 ~ $tmp0
+  if (rcx.0) then 3.11 ~ 0[3:4] | 1[0:1]
+}
+
+shl r8RWi1(eflags.r8W) {
+  $tmp0 = 0[7:8]
+  if T then 2.0 ~ $tmp0
+  if T then 2.2 ~ 0[0:1]
+  if T then 2.6 ~ 0[0:1] | 0[1:2] | 0[6:7] | 0[7:8]
+  if T then 2.7 ~ $tmp0
+  if T then 2.11 ~ $tmp0
+}
+
+shl r8RWr1R(rcx.r8Rp,eflags.r8W) {
+  $tmp0 = 0[0:1] | 0[1:2] | 0[2:3] | 0[3:4] | 0[4:5] | 0[5:6] | 0[6:7] | 0[7:8] | 1[0:1]
+  $tmp1 = 0[0:1] | 1[0:1]
+  $tmp2 = 1[0:1]
+  if (!rcx.0) || (rcx.0) then 0[0:1] |= $tmp2
+  if (!rcx.0) || (rcx.0) then 0[1:2] |= $tmp2
+  if (!rcx.0) || (rcx.0) then 0[2:3] |= $tmp2
+  if (!rcx.0) || (rcx.0) then 0[3:4] |= $tmp2
+  if (!rcx.0) || (rcx.0) then 0[4:5] |= $tmp2
+  if (!rcx.0) || (rcx.0) then 0[5:6] |= $tmp2
+  if (!rcx.0) || (rcx.0) then 0[6:7] |= $tmp2
+  if (!rcx.0) || (rcx.0) then 0[7:8] |= $tmp2
+  if (!rcx.0) || (rcx.0) then 3.0 ~ $tmp0
+  if (!rcx.0) || (rcx.0) then 3.2 ~ $tmp1
+  if (!rcx.0) || (rcx.0) then 3.4 ~ $tmp2
+  if (!rcx.0) || (rcx.0) then 3.6 ~ $tmp1
+  if (!rcx.0) || (rcx.0) then 3.7 ~ $tmp0
+  if (!rcx.0) || (rcx.0) then 3.11 ~ 0[7:8] | 1[0:1]
+}
+
+shr r1RWi1(eflags.r8W) {
+  $tmp0 = 0[0:1]
+  if T then 2.0 ~ $tmp0
+  if T then 2.2 ~ $tmp0
+  if T then 2.6 ~ $tmp0
+  if T then 2.11 ~ $tmp0
+}
+
+shr r2RWi1(eflags.r8W) {
+  $tmp0 = 0[1:2]
+  if T then 2.0 ~ $tmp0
+  if T then 2.2 ~ $tmp0
+  if T then 2.6 ~ $tmp0
+  if T then 2.11 ~ $tmp0
+}
+
+shr r4RWi1(eflags.r8W) {
+  if T then 2.0 ~ 0[1:2]
+  if T then 2.2 ~ 0[2:3]
+  if T then 2.6 ~ 0[2:3] | 0[3:4]
+  if T then 2.11 ~ 0[3:4]
+}
+
+shr r4RWr1R(rcx.r8Rp,eflags.r8W) {
+  $tmp0 = 0[0:1] | 0[1:2] | 0[2:3] | 0[3:4] | 1[0:1]
+  $tmp1 = 0[3:4] | 1[0:1]
+  $tmp2 = 1[0:1]
+  if (!rcx.0 && rcx.1) || (!rcx.0) || (rcx.0 && !rcx.1 && rcx.2) then 0[0:1] |= $tmp2
+  if (!rcx.0 && rcx.1) || (!rcx.0) || (rcx.0 && !rcx.1 && rcx.2) then 0[1:2] |= $tmp2
+  if (!rcx.0 && rcx.1) || (!rcx.0) || (rcx.0 && !rcx.1 && rcx.2) then 0[2:3] |= $tmp2
+  if (!rcx.0 && rcx.1) || (!rcx.0) || (rcx.0 && !rcx.1 && rcx.2) then 0[3:4] |= $tmp2
+  if (!rcx.0 && rcx.1) || (!rcx.0) || (rcx.0 && !rcx.1 && rcx.2) then 3.0 ~ $tmp0
+  if (!rcx.0 && rcx.1) || (!rcx.0) || (rcx.0 && !rcx.1 && rcx.2) then 3.2 ~ $tmp0
+  if (!rcx.0 && rcx.1) || (!rcx.0) || (rcx.0 && !rcx.1 && rcx.2) then 3.4 ~ $tmp2
+  if (!rcx.0 && rcx.1) || (!rcx.0) || (rcx.0 && !rcx.1 && rcx.2) then 3.6 ~ $tmp1
+  if (!rcx.0 && rcx.1) || (!rcx.0) || (rcx.0 && !rcx.1 && rcx.2) then 3.7 ~ $tmp2
+  if (!rcx.0 && rcx.1) || (!rcx.0) || (rcx.0 && !rcx.1 && rcx.2) then 3.11 ~ $tmp1
+}
+
+shr r8RWi1(eflags.r8W) {
+  if T then 2.0 ~ 0[3:4] | 0[7:8]
+  if T then 2.2 ~ 0[4:5] | 0[7:8]
+  if T then 2.6 ~ 0[4:5] | 0[5:6] | 0[6:7] | 0[7:8]
+  if T then 2.11 ~ 0[7:8]
+}
+
+shr r8RWi8(eflags.r8W) {
+  if T then 2.0 ~ 0[0:1]
+  if T then 2.2 ~ 0[0:1] | 0[1:2]
+  if T then 2.6 ~ 0[0:1] | 0[1:2] | 0[6:7] | 0[7:8]
+  if T then 2.11 ~ 0[7:8]
+}
+
+sub r4RWi4(eflags.r8W) {
+  $tmp0 = 0[0:1]
+  $tmp1 = 0[0:1] | 0[1:2] | 0[2:3] | 0[3:4]
+  if T then 2.0 ~ $tmp1
+  if T then 2.2 ~ $tmp0
+  if T then 2.4 ~ $tmp0
+  if T then 2.6 ~ $tmp0
+  if T then 2.7 ~ $tmp1
+  if T then 2.11 ~ 0[3:4]
+}
+
+sub r8RWi8(eflags.r8W) {
+  $tmp0 = 0[0:1]
+  $tmp1 = 0[2:3] | 0[3:4] | 0[6:7] | 0[7:8]
+  if T then 2.0 ~ $tmp1
+  if T then 2.2 ~ $tmp0
+  if T then 2.4 ~ $tmp0
+  if T then 2.7 ~ $tmp1
+  if T then 2.11 ~ 0[7:8]
+}
+
+sub r8RWr8R(eflags.r8W) {
+  $tmp0 = 0[0:1] | 0[1:2] | 0[2:3] | 0[3:4] | 0[4:5] | 0[5:6] | 0[6:7] | 0[7:8] | 1[3:4] | 1[4:5] | 1[5:6] | 1[6:7] | 1[7:8]
+  $tmp1 = 0[0:1] | 1[0:1]
+  if T then 0[0:1] |= 1[0:1]
+  if T then 0[1:2] |= 1[0:1] | 1[1:2]
+  if T then 0[2:3] |= 1[0:1] | 1[1:2] | 1[2:3]
+  if T then 0[3:4] |= 1[1:2] | 1[2:3] | 1[3:4]
+  if T then 0[4:5] |= 1[2:3] | 1[3:4] | 1[4:5]
+  if T then 0[5:6] |= 1[3:4] | 1[4:5] | 1[5:6]
+  if T then 0[6:7] |= 1[3:4] | 1[4:5] | 1[5:6] | 1[6:7]
+  if T then 0[7:8] |= 1[3:4] | 1[4:5] | 1[5:6] | 1[6:7] | 1[7:8]
+  if T then 2.0 ~ $tmp0
+  if T then 2.2 ~ $tmp1
+  if T then 2.4 ~ $tmp1
+  if T then 2.6 ~ 0[0:1] | 1[7:8]
+  if T then 2.7 ~ $tmp0
+  if T then 2.11 ~ 0[6:7] | 0[7:8] | 1[6:7] | 1[7:8]
+}
+
+test m1RWi1(eflags.r8W) {
+  $tmp0 = 0[0:1]
+  if T then 2.2 ~ $tmp0
+  if T then 2.6 ~ $tmp0
+}
+
+test m1Rr1R(eflags.r8W) {
+  $tmp0 = 0[0:1] | 1[0:1]
+  if T then 2.2 ~ $tmp0
+  if T then 2.6 ~ $tmp0
+  if T then 2.7 ~ $tmp0
+}
+
+test m4RWi4(eflags.r8W) {
+  if T then 2.6 ~ 0[1:2]
+}
+
+test r1Rr1R(eflags.r8W) {
+  $tmp0 = 0[0:1] | 1[0:1]
+  if T then 2.2 ~ $tmp0
+  if T then 2.6 ~ $tmp0
+  if T then 2.7 ~ $tmp0
+}
+
+test r4RWi4(eflags.r8W) {
+  if T then 2.2 ~ 0[0:1]
+  if T then 2.6 ~ 0[0:1] | 0[1:2]
+}
+
+test r4Rr4R(eflags.r8W) {
+  if T then 2.2 ~ 0[0:1] | 1[0:1]
+  if T then 2.6 ~ 0[0:1] | 0[1:2] | 0[2:3] | 0[3:4] | 1[0:1] | 1[1:2] | 1[2:3] | 1[3:4]
+  if T then 2.7 ~ 0[3:4] | 1[3:4]
+}
+
+test r8Rr8R(eflags.r8W) {
+  if T then 2.2 ~ 0[0:1] | 1[0:1]
+  if T then 2.6 ~ 0[0:1] | 0[1:2] | 0[2:3] | 0[3:4] | 0[4:5] | 0[5:6] | 0[6:7] | 0[7:8] | 1[0:1] | 1[1:2] | 1[2:3] | 1[3:4] | 1[4:5] | 1[5:6] | 1[6:7] | 1[7:8]
+  if T then 2.7 ~ 0[7:8] | 1[7:8]
+}
+
+xchg r8RWr8RW {
+  if T then 0[0:8] |= 1[0:8]
+  if T then 1[0:8] |= 0[0:8]
+}
+
+xor r4RWi4(eflags.r8W) {
+  $tmp0 = 0[0:1]
+  if T then 2.2 ~ $tmp0
+  if T then 2.6 ~ $tmp0
+  if T then 2.7 ~ 0[3:4]
+}
+
+xor r4RWr4R(eflags.r8W) {
+  if T then 0[0:4] |= 1[0:4]
+  if T then 2.2 ~ 0[0:1] | 1[0:1]
+  if T then 2.6 ~ 0[0:1] | 1[3:4]
+  if T then 2.7 ~ 0[3:4] | 1[3:4]
+}
+
+xor r8RWm8R(eflags.r8W) {
+  if T then 0[0:8] |= 1[0:8]
+  if T then 2.2 ~ 0[0:1] | 1[0:1]
+  if T then 2.6 ~ 0[0:1] | 1[7:8]
+  if T then 2.7 ~ 0[7:8] | 1[7:8]
+}
+
+edge_case(xor): if 0 === 1 then clear(0)
+

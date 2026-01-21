@@ -1,0 +1,39 @@
+:B:
+
+add r1RWr1R(eflags.r8W,rip.r8W) {
+  $tmp0 = 0[0:1] | 1[0:1]
+  if T then 0[0:1] |= 1[0:1]
+  if T then 2.0 ~ $tmp0
+  if T then 2.2 ~ $tmp0
+  if T then 2.4 ~ $tmp0
+  if T then 2.6 ~ $tmp0
+  if T then 2.7 ~ $tmp0
+  if T then 2.11 ~ $tmp0
+}
+
+cmove r8Wr8R(eflags.r8Rp,rip.r8W) {
+  if (eflags.6) then 0[0:8] = 1[0:8]
+}
+
+mov m1Wi1 {
+  if T then clear(0)
+}
+
+lea r4Wm4R(rip.r8W) {
+  if T then 0[0:4] = @1
+}
+
+xor r4RWr4R(eflags.r8W,rip.r8W) {
+  if T then 0[0:4] |= 1[0:4]
+  if T then 2.2 ~ 0[0:1] | 1[0:1]
+  if T then 2.6 ~ 0[0:1] | 1[3:4]
+  if T then 2.7 ~ 0[3:4] | 1[3:4]
+}
+
+ret (rip.r8W,rsp.r8RW,[stack+0].s8R) {
+  if T then 0[0:4] = 2[0:4]
+  if T then 0[0:4] |~ 1[0:8]
+}
+
+edge_case(xor): if 0 === 1 then clear(0)
+

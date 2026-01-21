@@ -1,0 +1,23 @@
+Some taint propagation functions are not being hooked correctly. Is it because stack
+operands are not correctly matched, i.e. we're checking for a register when we should
+be checking for a mem operand?
+
+Support special cases for rules like xor eax, eax (see ir2dbi.c)
+
+Running tests
+=============
+./run-pin.sh tools/obj-intel64/smudge-test-pin.so tests/simple 2>&1 | less
+
+simple.c contains four hardcoded assembly instructions:
+  or eax, eax
+  or ebx, ebx
+  or ecx, ecx
+  or edx, edx
+
+These are currently not instrumented (as mentioned by smudge-test-pin.so) because we have no
+rule for taint_or_r4r4. Add a test case to the fuzzer inputs so that we obtain a rule for or r4r4,
+make sure this rule is correct, and then verify that it is correctly applied to the simple.c
+test program. Then, apply some initial taint and try to propagate taint through or instructions,
+verify that it works as expected. It would be nice to have some well-defined taint sources and
+sinks in simple.c at the start/end of the "run" function.
+

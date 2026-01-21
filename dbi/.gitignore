@@ -1,0 +1,14 @@
+/pin/ir2dbi-pin
+/pin/lib/obj-intel64
+/pin/tools/obj-intel64
+/pin/tests/simple
+/pin/tests/simple2
+/pin/tests/udp-loopback
+/pin/tests/data-exfil
+/test/ir2dbi-test
+/test/shadow-mem-test
+/test/taint-test-pin
+/test/shadow-mem-test-boost
+/test/shadow-mem-test-legacy
+/old/ir2dbi
+/old/pin/ir2dbi-pin

@@ -1,0 +1,9 @@
+The Espresso boolean function minimization algorithm, as seen in the Balsa project
+	http://apt.cs.manchester.ac.uk/projects/tools/balsa/
+	http://apt.cs.manchester.ac.uk/ftp/pub/apt/balsa/other-software/espresso-ab-1.0.tar.gz
+
+	Tested on Ubuntu:
+	* tar xvzf espresso-ab-1.0.tar.gz
+	* cd espresso-ab-1.0
+	* ./configure CC=gcc-4.8
+	* make

@@ -1,0 +1,8 @@
+/analyzer
+/stack-analyzer
+/insfuzz
+/obj
+/test/test_superreg
+/smudge.log
+/smudge.obs
+/verbose.log

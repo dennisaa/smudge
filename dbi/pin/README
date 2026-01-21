@@ -1,0 +1,9 @@
+Basic taint test:
+	./run-pin.sh tools/obj-intel64/smudge-test-pin.so tests/simple
+
+	This runs the smudge-test-pin tool on a test program called 'simple'.
+
+	Note that running other programs, such as /bin/ls, may not invoke the
+	fini function if the program under test exits with 'exit()' rather than
+	returning from main. This is true for many coreutils programs.
+

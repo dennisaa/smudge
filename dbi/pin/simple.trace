@@ -1,0 +1,21 @@
+Running command '/home/dnx/bin/pin/pin-3.17-98314-g0c048d619-gcc-linux/pin -t tools/obj-intel64/smudge-test-pin.so -- tests/simple '
+Smudge test (Pin)
+Initializing Smudge
+Inserting instruction hooks
+Starting program
+Test init
+Running test
+Activating instruction hooks
+0x5637e297e19d: push (thread_id=0, src_reg=rax, stack_addr=0x7fff6a77f670)
+Checking taint for register rax
+0x5637e297e19e: pop (thread_id=0, dst_reg=rax, stack_addr=0x7fff6a77f670)
+Tainting register rax
+0x5637e297e19f: mov (thread_id=0, src_reg=rax, dst_reg=rdi)
+0x5637e297e1a2: push (thread_id=0, src_reg=rdi, stack_addr=0x7fff6a77f670)
+Checking taint for register rdi
+!!! Register rdi is tainted !!!
+0x5637e297e1a3: pop (thread_id=0, dst_reg=rdi, stack_addr=0x7fff6a77f670)
+Tainting register rdi
+Deactivating instruction hooks
+Test fini
+Terminating
